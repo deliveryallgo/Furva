@@ -1,0 +1,32 @@
+{
+  "extends": "../../../tsconfig.base.json",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "noEmit": true,
+    "emitDeclarationOnly": false,
+    "composite": false,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "lib": [
+      "es2022"
+    ],
+    "types": [
+      "react"
+    ]
+  },
+  "include": [
+    "src/**/*.ts",
+    "src/**/*.tsx"
+  ],
+  "references": [
+    {
+      "path": "../../../packages/ui/mobile/tsconfig.lib.json"
+    },
+    {
+      "path": "../../../libs/types/tsconfig.lib.json"
+    },
+    {
+      "path": "../../../libs/constants/tsconfig.lib.json"
+    }
+  ]
+}

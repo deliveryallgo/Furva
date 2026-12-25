@@ -1,0 +1,74 @@
+# compiled output
+dist
+tmp
+out-tsc
+*.tsbuildinfo
+
+# dependencies
+node_modules
+
+# IDEs and editors
+/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Nx
+.nx/cache
+.nx/workspace-data
+.nx/polygraph
+.nx/self-healing
+.nx/migrate-runs
+
+# Next.js
+.next
+out
+
+# Expo
+.expo/
+.yarn/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+web-build/
+cache/
+test-output
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Deployment & Local Uploads
+.vercel
+uploads/
+
+# Playwright & Test Reports
+playwright-report/
+blob-report/
+test-results/
+
+# Logs & Diagnostics
+*.log
+*.pid
+*.seed
+*.pid.lock
+.eslintcache
+.stylelintcache

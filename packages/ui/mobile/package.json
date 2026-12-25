@@ -1,0 +1,93 @@
+{
+  "name": "@furva/ui-mobile",
+  "version": "0.0.1",
+  "private": true,
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "@furva/source": "./src/index.ts",
+      "types": "./src/index.ts",
+      "import": "./src/index.ts",
+      "default": "./src/index.ts"
+    },
+    "./components": {
+      "@furva/source": "./src/components/index.ts",
+      "types": "./src/components/index.ts",
+      "import": "./src/components/index.ts",
+      "default": "./src/components/index.ts"
+    },
+    "./pages": {
+      "@furva/source": "./src/pages/index.ts",
+      "types": "./src/pages/index.ts",
+      "import": "./src/pages/index.ts",
+      "default": "./src/pages/index.ts"
+    },
+    "./lib": {
+      "@furva/source": "./src/lib/index.ts",
+      "types": "./src/lib/index.ts",
+      "import": "./src/lib/index.ts",
+      "default": "./src/lib/index.ts"
+    },
+    "./hooks": {
+      "@furva/source": "./src/hooks/index.ts",
+      "types": "./src/hooks/index.ts",
+      "import": "./src/hooks/index.ts",
+      "default": "./src/hooks/index.ts"
+    },
+    "./theme": {
+      "@furva/source": "./src/theme/index.ts",
+      "types": "./src/theme/index.ts",
+      "import": "./src/theme/index.ts",
+      "default": "./src/theme/index.ts"
+    },
+    "./utils": {
+      "@furva/source": "./src/utils/index.ts",
+      "types": "./src/utils/index.ts",
+      "import": "./src/utils/index.ts",
+      "default": "./src/utils/index.ts"
+    },
+    "./styles.css": "./src/styles.css",
+    "./package.json": "./package.json"
+  },
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "nx": {
+    "name": "ui-mobile",
+    "tags": [
+      "scope:mobile",
+      "type:ui"
+    ]
+  },
+  "peerDependencies": {
+    "heroui-native": "^1.1.1",
+    "react": "^19.2.0",
+    "react-native": ">=0.85.3",
+    "react-native-gesture-handler": "~3.3.0",
+    "react-native-reanimated": "4.7.1",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-screens": "~4.31.0",
+    "uniwind": "^1.14.0"
+  },
+  "dependencies": {
+    "@furva/constants": "workspace:*",
+    "@furva/types": "workspace:*",
+    "@furva/utils": "workspace:*",
+    "@hugeicons/core-free-icons": "catalog:",
+    "@hugeicons/react-native": "catalog:",
+    "tailwind-merge": "catalog:",
+    "tailwind-variants": "catalog:"
+  },
+  "devDependencies": {
+    "expo-router": "catalog:",
+    "expo-status-bar": "catalog:",
+    "heroui-native": "catalog:",
+    "react": "catalog:",
+    "react-native": "catalog:",
+    "react-native-gesture-handler": "catalog:",
+    "react-native-safe-area-context": "catalog:",
+    "tailwindcss": "catalog:",
+    "uniwind": "catalog:"
+  }
+}

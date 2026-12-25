@@ -1,0 +1,15 @@
+{
+  "name": "@furva/web-merchant-e2e",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "name": "web-merchant-e2e",
+    "tags": [
+      "scope:web",
+      "type:e2e"
+    ],
+    "implicitDependencies": [
+      "web-merchant"
+    ]
+  }
+}

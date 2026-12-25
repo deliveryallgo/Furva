@@ -1,0 +1,8 @@
+node_modules
+dist
+.next
+.expo
+out-tsc
+test-output
+pnpm-lock.yaml
+*.tsbuildinfo

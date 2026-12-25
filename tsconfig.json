@@ -1,0 +1,68 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compileOnSave": false,
+  "files": [],
+  "references": [
+    {
+      "path": "./apps/api"
+    },
+    {
+      "path": "./apps/web/admin"
+    },
+    {
+      "path": "./apps/web/customer"
+    },
+    {
+      "path": "./apps/web/merchant"
+    },
+    {
+      "path": "./apps/web/rider"
+    },
+    {
+      "path": "./apps/mobile/customer"
+    },
+    {
+      "path": "./apps/mobile/merchant"
+    },
+    {
+      "path": "./apps/mobile/rider"
+    },
+    {
+      "path": "./packages/ui/web"
+    },
+    {
+      "path": "./packages/ui/mobile"
+    },
+    {
+      "path": "./libs/constants"
+    },
+    {
+      "path": "./libs/database"
+    },
+    {
+      "path": "./libs/env"
+    },
+    {
+      "path": "./libs/types"
+    },
+    {
+      "path": "./libs/utils"
+    },
+    {
+      "path": "./libs/validation"
+    },
+    {
+      "path": "./tools/e2e/web-admin-e2e"
+    },
+    {
+      "path": "./tools/e2e/web-customer-e2e"
+    },
+    {
+      "path": "./tools/e2e/web-merchant-e2e"
+    },
+    {
+      "path": "./tools/e2e/web-rider-e2e"
+    }
+  ],
+  "compilerOptions": {}
+}

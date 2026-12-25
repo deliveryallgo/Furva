@@ -1,0 +1,59 @@
+{
+  "name": "@furva/api",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "nx": {
+    "name": "api",
+    "tags": [
+      "scope:api",
+      "type:app"
+    ],
+    "targets": {
+      "serve": {
+        "continuous": true,
+        "executor": "@nx/js:node",
+        "defaultConfiguration": "development",
+        "dependsOn": [
+          "build"
+        ],
+        "options": {
+          "buildTarget": "api:build",
+          "runBuildTargetDependencies": false
+        },
+        "configurations": {
+          "development": {
+            "buildTarget": "api:build:development"
+          },
+          "production": {
+            "buildTarget": "api:build:production"
+          }
+        }
+      }
+    }
+  },
+  "dependencies": {
+    "@furva/constants": "workspace:*",
+    "@furva/database": "workspace:*",
+    "@furva/env": "workspace:*",
+    "@furva/types": "workspace:*",
+    "@furva/utils": "workspace:*",
+    "@furva/validation": "workspace:*",
+    "@nestjs/common": "catalog:",
+    "@nestjs/core": "catalog:",
+    "@nestjs/platform-express": "catalog:",
+    "express": "catalog:",
+    "helmet": "catalog:",
+    "reflect-metadata": "catalog:",
+    "rxjs": "catalog:",
+    "tslib": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@nestjs/testing": "^12.0.0",
+    "@types/express": "^5.0.0"
+  }
+}

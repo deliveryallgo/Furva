@@ -1,0 +1,86 @@
+packages:
+  - 'apps/api'
+  - 'apps/web/*'
+  - 'apps/mobile/*'
+  - 'packages/ui/*'
+  - 'libs/*'
+  - 'tools/e2e/*'
+
+catalog:
+  react: '19.3.1'
+  react-dom: '19.3.1'
+  next: '~16.4.1'
+  typescript: '~6.0.3'
+  zod: '^4.6.7'
+  tailwindcss: '^4.3.5'
+  postcss: '^8.5.34'
+  '@tailwindcss/postcss': '^4.3.5'
+  '@heroui/react': '^3.2.8'
+  '@heroui/styles': '^3.2.8'
+  heroui-native: '^1.1.1'
+  uniwind: '^1.14.0'
+  next-themes: '^0.4.6'
+  tailwind-merge: '^3.7.2'
+  tailwind-variants: '^3.3.1'
+  '@hugeicons/core-free-icons': '^4.4.0'
+  '@hugeicons/react': '^1.1.10'
+  '@hugeicons/react-native': '^1.0.18'
+  expo: '~58.1.1'
+  expo-router: '~58.0.35'
+  expo-status-bar: '~58.0.6'
+  expo-splash-screen: '^58.0.0'
+  expo-system-ui: '^58.0.0'
+  '@expo/metro-runtime': '~58.0.19'
+  react-native: '0.88.2'
+  react-native-gesture-handler: '~3.3.0'
+  react-native-reanimated: '4.7.1'
+  react-native-safe-area-context: '~5.11.1'
+  react-native-screens: '~4.31.0'
+  react-native-svg: '15.16.0'
+  react-native-svg-transformer: '~1.5.1'
+  react-native-web: '~0.21.0'
+  react-native-worklets: '0.13.0'
+  react-native-keyboard-controller: '1.22.7'
+  '@nestjs/common': '^12.0.0'
+  '@nestjs/core': '^12.0.0'
+  '@nestjs/platform-express': '^12.0.0'
+  express: '^5.1.0'
+  helmet: '^9.0.0'
+  reflect-metadata: '^0.2.0'
+  rxjs: '^7.8.0'
+  tslib: '^2.3.0'
+
+overrides:
+  # websocket-driver 0.7.x is vulnerable; 0.8.3 preserves the public APIs used by both parents.
+  'faye-websocket>websocket-driver': 0.8.3
+  'sockjs>websocket-driver': 0.8.3
+  'jsdom>parse5': '>=8.1.1'
+  '@types/jsdom>parse5': '>=8.1.1'
+  'domutils': '>=4.1.0'
+  'css-what': '>=8.1.0'
+
+allowBuilds:
+  '@parcel/watcher': false
+  sharp: false
+  unrs-resolver: false
+  '@swc/core': false
+  nx: true
+  '@nestjs/core': false
+  esbuild: true
+  '@prisma/client': false
+  better-sqlite3: false
+  '@scarf/scarf': false
+
+minimumReleaseAgeExclude:
+  - '@expo/cli@58.1.24'
+  - '@expo/log-box@58.0.16'
+  - '@expo/metro-config@58.0.26'
+  - '@expo/metro-file-map@58.0.9'
+  - '@expo/router-server@58.0.26'
+  - babel-preset-expo@58.0.29
+  - expo-file-system@58.0.17
+  - expo@58.1.2
+  - expo-router@58.0.35
+  - expo-secure-store@58.0.4
+  - expo-status-bar@58.0.6
+  - '@expo/metro-runtime@58.0.19'

@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Furva Rider",
+    "slug": "furva-rider",
+    "scheme": "furva-rider",
+    "version": "0.0.1",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}

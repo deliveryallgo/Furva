@@ -1,0 +1,44 @@
+{
+  "name": "@furva/mobile-customer",
+  "version": "0.0.1",
+  "main": "expo-router/entry",
+  "private": true,
+  "nx": {
+    "name": "mobile-customer",
+    "tags": [
+      "scope:mobile",
+      "type:app"
+    ]
+  },
+  "dependencies": {
+    "@furva/constants": "workspace:*",
+    "@furva/types": "workspace:*",
+    "@furva/ui-mobile": "workspace:*",
+    "@expo/metro-runtime": "catalog:",
+    "@hugeicons/core-free-icons": "catalog:",
+    "@hugeicons/react-native": "catalog:",
+    "expo": "catalog:",
+    "expo-router": "catalog:",
+    "expo-splash-screen": "catalog:",
+    "expo-status-bar": "catalog:",
+    "expo-system-ui": "catalog:",
+    "heroui-native": "catalog:",
+    "react": "catalog:",
+    "react-dom": "catalog:",
+    "react-native": "catalog:",
+    "react-native-gesture-handler": "catalog:",
+    "react-native-reanimated": "catalog:",
+    "react-native-safe-area-context": "catalog:",
+    "react-native-screens": "catalog:",
+    "react-native-svg": "catalog:",
+    "react-native-svg-transformer": "catalog:",
+    "react-native-web": "catalog:",
+    "react-native-worklets": "catalog:",
+    "tailwind-merge": "catalog:",
+    "tailwind-variants": "catalog:",
+    "uniwind": "catalog:"
+  },
+  "devDependencies": {
+    "tailwindcss": "catalog:"
+  }
+}

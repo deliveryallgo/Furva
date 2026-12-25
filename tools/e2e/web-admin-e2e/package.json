@@ -1,0 +1,15 @@
+{
+  "name": "@furva/web-admin-e2e",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "name": "web-admin-e2e",
+    "tags": [
+      "scope:web",
+      "type:e2e"
+    ],
+    "implicitDependencies": [
+      "web-admin"
+    ]
+  }
+}
